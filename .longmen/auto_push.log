@@ -828,3 +828,10 @@ To https://github.com/linxi2916/longmen-ta-linxi.git
    f53b331..71e7a66  main -> main
 [周四 2026/12/10 23:00:07.04] 上传成功 
 [周六 2026/12/12 23:00:02.00] === 开始每日上传 (~2,2%dt:~4,2%dt:~6,2) === 
+warning: in the working copy of '.longmen/auto_push.log', LF will be replaced by CRLF the next time Git touches it
+[main e1e4b97] 每日上传 ~2,2%dt:~4,2%dt:~6,2 - 林喜
+ 1 file changed, 7 insertions(+)
+To https://github.com/linxi2916/longmen-ta-linxi.git
+   71e7a66..e1e4b97  main -> main
+[周六 2026/12/12 23:00:06.41] 上传成功 
+[周日 2026/12/13 23:00:01.96] === 开始每日上传 (~2,2%dt:~4,2%dt:~6,2) === 
